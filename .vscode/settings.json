@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "beep.h": "c",
+        "stm32f10x.h": "c",
+        "ledplus.h": "c",
+        "key.h": "c",
+        "systick.h": "c",
+        "task.h": "c",
+        "freertos_start_demo.h": "c",
+        "gather_task.h": "c",
+        "excute_task.h": "c",
+        "bluetooth_task.h": "c"
+    }
+}

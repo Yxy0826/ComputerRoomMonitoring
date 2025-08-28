@@ -1,0 +1,74 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.28.0.0
+Copyright (C) 2019 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 111 admin, 111, LIC=X96CK-Z13IQ-RA2DM-XTFMM-F48UW-17S2K
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.28.0.0
+Toolchain Path:  D:\software\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.28.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      UL2CM3.DLL V1.162.16.0
+Dialog DLL:      TCM.DLL V1.36.2.0
+ 
+<h2>Project:</h2>
+F:\Desktop\code\stm32\ComputerRoomMonitoring\st-template.uvprojx
+Project File Date:  08/28/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'D:\software\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+compiling config_task.c...
+.\Public\systick.h(7): warning:  #1295-D: Deprecated declaration SysTick_Init - give arg types
+  void SysTick_Init();
+.\Drivers\usart\myusart.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif
+.\FreeRTOS\include\FreeRTOSConfig.h(123): warning:  #1-D: last line of file ends without a newline
+  #endif /* FREERTOS_CONFIG_H */
+.\Drivers\led\ledplus.h(16): warning:  #1295-D: Deprecated declaration ledInit - give arg types
+  void ledInit();
+.\App\config\configLogic.h(23): warning:  #1-D: last line of file ends without a newline
+  #endif
+.\App\execute\excute_task.h(22): warning:  #1295-D: Deprecated declaration init_excute_task - give arg types
+  void init_excute_task();
+.\App\execute\excute_task.h(25): warning:  #1295-D: Deprecated declaration create_excute_task - give arg types
+  void create_excute_task();
+.\App\execute\excute_task.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+App\config\configLogic.h(23): warning:  #1-D: last line of file ends without a newline
+  #endif
+App\config\config_task.h(17): warning:  #1295-D: Deprecated declaration init_config_task - give arg types
+  void init_config_task();
+App\config\config_task.h(20): warning:  #1295-D: Deprecated declaration create_config_task - give arg types
+  void create_config_task();
+App\config\config_task.c: 11 warnings, 0 errors
+linking...
+Program Size: Code=26420 RO-data=6644 RW-data=264 ZI-data=13848  
+FromELF: creating hex file...
+".\Obj\st-template.axf" - 0 Error(s), 11 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.1.0.5.pack
+                Keil.STM32F1xx_DFP.1.0.5
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  D:\software\Arm\Packs\Keil\STM32F1xx_DFP\1.0.5\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
